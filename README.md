@@ -89,6 +89,7 @@ A curated list of awesome human-robot interaction libraries and resources
 
 ## [Other Awesome Lists](#other-awesome-lists)
 
+* [Awesome Embodied AI](https://botstest.com/) ([resource list](https://github.com/fendouai/awesome-embodied-ai)) - Bilingual robotics resources covering hardware, software, models, datasets, and benchmarks.
 * [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - This is a list of various libraries and software for robotics. It's also attempting to provide some comparisons for selected libraries and software.
 
 ## [Contributing](#contributing)
